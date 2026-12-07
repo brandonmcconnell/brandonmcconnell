@@ -59,11 +59,11 @@
 
 ### My latest tweets
 <!-- TWITTER:START -->
+- [this would be a killer feature @apple](https://x.com/branmcconnell/status/2130001860157214827)
 - [using the iPhone Duo is easily the most fun I’ve had using a device in years @Apple OVER-cooked](https://x.com/branmcconnell/status/2128939199302598700)
 - [granola knows things about me i’m certain i never talked about in meetings 😶‍🌫️](https://x.com/branmcconnell/status/2128233023334220038)
 - [.@photomatt wordpress in rust on the horizon? 👀](https://x.com/branmcconnell/status/2128165921823019261)
 - [had the pleasure of chatting with the @flinthq team the other day about what marketing looks like in the age of agents awesome product, stacked team](https://x.com/branmcconnell/status/2126109980319531507)
-- [who’s making the “build once, use everywhere” toolkit for building and distributing plugins for AI services and applications? — to be clear, I’m not talking about setting up and using your plugins everywhere. @executorsh is the clear winner in that category](https://x.com/branmcconnell/status/2126062160983826725)
 <!-- TWITTER:END -->
 
 <h3 align="left">Connect with me</h3>
