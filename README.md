@@ -59,11 +59,11 @@
 
 ### My latest tweets
 <!-- TWITTER:START -->
+- [Introducing Captains v2 • Brand-new chat UI with reactions, replies, and inline decisions • 61% faster diffs and 57% faster scrolling • 60 fps Mac streaming, 7x faster computer use, and 1 TB Drives • Design Mode and inline annotations Live now in Capy 0.12.0](https://x.com/capydotai/status/2131523494227890394)
 - [this would be a killer feature @apple](https://x.com/branmcconnell/status/2130001860157214827)
 - [using the iPhone Duo is easily the most fun I’ve had using a device in years @Apple OVER-cooked](https://x.com/branmcconnell/status/2128939199302598700)
 - [granola knows things about me i’m certain i never talked about in meetings 😶‍🌫️](https://x.com/branmcconnell/status/2128233023334220038)
 - [.@photomatt wordpress in rust on the horizon? 👀](https://x.com/branmcconnell/status/2128165921823019261)
-- [had the pleasure of chatting with the @flinthq team the other day about what marketing looks like in the age of agents awesome product, stacked team](https://x.com/branmcconnell/status/2126109980319531507)
 <!-- TWITTER:END -->
 
 <h3 align="left">Connect with me</h3>
