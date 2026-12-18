@@ -59,11 +59,11 @@
 
 ### My latest tweets
 <!-- TWITTER:START -->
+- [my in-laws can finally vibe code!](https://x.com/branmcconnell/status/2133772202273284154)
 - [My GitHub is worth $131,781. 10x Unicorn and 9.6% of torvalds. What&#39;s yours?](https://x.com/branmcconnell/status/2133742997959475551)
 - [QuiverAI is taking the world by storm First, agent-piloted SVG vectorization that far outpaces all of @Adobe’s progress Now, icons. Next, entire typefaces. Calling it.](https://x.com/branmcconnell/status/2132949412209209688)
 - [dune 3 the way nolan intended](https://x.com/branmcconnell/status/2132652177797877829)
 - [Introducing Captains v2 • Brand-new chat UI with reactions, replies, and inline decisions • 61% faster diffs and 57% faster scrolling • 60 fps Mac streaming, 7x faster computer use, and 1 TB Drives • Design Mode and inline annotations Live now in Capy 0.12.0](https://x.com/capydotai/status/2131523494227890394)
-- [this would be a killer feature @apple](https://x.com/branmcconnell/status/2130001860157214827)
 <!-- TWITTER:END -->
 
 <h3 align="left">Connect with me</h3>
