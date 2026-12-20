@@ -59,11 +59,11 @@
 
 ### My latest tweets
 <!-- TWITTER:START -->
+- [we need post quantum paper shredders](https://x.com/branmcconnell/status/2134760718620676142)
 - [just watched #DunePartThree chani dancing enthusiastically as a colossal worm rushes towards her…something, something AI…](https://x.com/branmcconnell/status/2134756963300921841)
 - [“Tembot” was right there](https://x.com/branmcconnell/status/2134318738203885935)
 - [my in-laws can finally vibe code!](https://x.com/branmcconnell/status/2133772202273284154)
 - [My GitHub is worth $131,781. 10x Unicorn and 9.6% of torvalds. What&#39;s yours?](https://x.com/branmcconnell/status/2133742997959475551)
-- [QuiverAI is taking the world by storm First, agent-piloted SVG vectorization that far outpaces all of @Adobe’s progress Now, icons. Next, entire typefaces. Calling it.](https://x.com/branmcconnell/status/2132949412209209688)
 <!-- TWITTER:END -->
 
 <h3 align="left">Connect with me</h3>
